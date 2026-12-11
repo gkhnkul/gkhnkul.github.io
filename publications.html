@@ -1,71 +1,50 @@
----
-layout: page
-title: Publications
-lede: Peer-reviewed work from the lab and earlier collaborations. PI's name is highlighted; clickable titles link to publisher or preprint.
-permalink: /publications/
----
-
-<p class="muted" style="font-size:.92rem">
-  For the most up-to-date listing, see
-  {%- if site.pi.scholar != "" %}
-    <a href="https://scholar.google.com/citations?user={{ site.pi.scholar }}">Google Scholar</a> ·
-  {%- endif %}
-  <a href="https://dblp.org/pid/{{ site.pi.dblp }}.html">DBLP</a>.
-</p>
-
-{%- assign _pubs = site.data.publications -%}
-
-{%- if _pubs.journal -%}
-<section class="pub-section">
-  <h2>Journal Papers <span class="pub-count">{{ _pubs.journal | size }} entries</span></h2>
-  <ol class="pub-list">
-    {%- for pub in _pubs.journal -%}
-    {%- include pub_entry.html pub=pub -%}
-    {%- endfor -%}
-  </ol>
-</section>
-{%- endif -%}
-
-{%- if _pubs.bookchapter -%}
-<section class="pub-section">
-  <h2>Book Chapters <span class="pub-count">{{ _pubs.bookchapter | size }} entries</span></h2>
-  <ol class="pub-list">
-    {%- for pub in _pubs.bookchapter -%}
-    {%- include pub_entry.html pub=pub -%}
-    {%- endfor -%}
-  </ol>
-</section>
-{%- endif -%}
-
-{%- if _pubs.conference -%}
-<section class="pub-section">
-  <h2>Conference Papers <span class="pub-count">{{ _pubs.conference | size }} entries</span></h2>
-  <ol class="pub-list">
-    {%- for pub in _pubs.conference -%}
-    {%- include pub_entry.html pub=pub -%}
-    {%- endfor -%}
-  </ol>
-</section>
-{%- endif -%}
-
-{%- if _pubs.posters -%}
-<section class="pub-section">
-  <h2>Poster Presentations <span class="pub-count">{{ _pubs.posters | size }} entries</span></h2>
-  <ol class="pub-list">
-    {%- for pub in _pubs.posters -%}
-    {%- include pub_entry.html pub=pub -%}
-    {%- endfor -%}
-  </ol>
-</section>
-{%- endif -%}
-
-{%- if _pubs.reports -%}
-<section class="pub-section">
-  <h2>Project Reports <span class="pub-count">{{ _pubs.reports | size }} entries</span></h2>
-  <ol class="pub-list">
-    {%- for pub in _pubs.reports -%}
-    {%- include pub_entry.html pub=pub -%}
-    {%- endfor -%}
-  </ol>
-</section>
-{%- endif -%}
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2775.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 11.0px 0.0px; font: 11.0px Times; -webkit-text-stroke: #000000}
+    p.p3 {margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000}
+    li.li1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 11.0px Times; text-decoration: underline ; font-kerning: none; color: #0000e3; -webkit-text-stroke: 0px #0000e3}
+    span.s3 {-webkit-text-stroke: 0px #000000}
+    ol.ol1 {list-style-type: decimal}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">--- layout: page title: Publications lede: Peer-reviewed work from the lab and earlier collaborations. PI's name is highlighted; clickable titles link to publisher or preprint. permalink: /publications/ ---</span></p>
+<p class="p2"><span class="s1">For the most up-to-date listing, see {%- if site.pi.scholar != "" %} <a href="https://scholar.google.com/citations?user=%7B%7B%20site.pi.scholar%20%7D%7D"><span class="s2">Google Scholar</span></a> Â· {%- endif %} <a href="https://dblp.org/pid/%7B%7B%20site.pi.dblp%20%7D%7D.html"><span class="s2">DBLP</span></a>.</span></p>
+<p class="p1"><span class="s1">{%- assign _pubs = site.data.publications -%} {%- if _pubs.conference -%}</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Conference Papers {{ _pubs.conference | size }} entries</b><b></b></span></h2>
+<ol class="ol1">
+  <li class="li1"><span class="s3"></span><span class="s1">{%- for pub in _pubs.conference -%} {%- include pub_entry.html pub=pub -%} {%- endfor -%}</span></li>
+</ol>
+<p class="p1"><span class="s1">{%- endif -%} {%- if _pubs.journal -%}</span></p>
+<p class="p3"><span class="s1"><b>Journal Papers {{ _pubs.journal | size }} entries</b><b></b></span></p>
+<ol class="ol1">
+  <li class="li1"><span class="s3"></span><span class="s1">{%- for pub in _pubs.journal -%} {%- include pub_entry.html pub=pub -%} {%- endfor -%}</span></li>
+</ol>
+<p class="p1"><span class="s1">{%- endif -%} {%- if _pubs.bookchapter -%}</span></p>
+<p class="p3"><span class="s1"><b>Book Chapters {{ _pubs.bookchapter | size }} entries</b><b></b></span></p>
+<ol class="ol1">
+  <li class="li1"><span class="s3"></span><span class="s1">{%- for pub in _pubs.bookchapter -%} {%- include pub_entry.html pub=pub -%} {%- endfor -%}</span></li>
+</ol>
+<p class="p1"><span class="s1">{%- endif -%}<span class="Apple-converted-space">  </span>{%- if _pubs.posters -%}</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Poster Presentations {{ _pubs.posters | size }} entries</b><b></b></span></h2>
+<ol class="ol1">
+  <li class="li1"><span class="s3"></span><span class="s1">{%- for pub in _pubs.posters -%} {%- include pub_entry.html pub=pub -%} {%- endfor -%}</span></li>
+</ol>
+<p class="p1"><span class="s1">{%- endif -%} {%- if _pubs.reports -%}</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Project Reports {{ _pubs.reports | size }} entries</b><b></b></span></h2>
+<ol class="ol1">
+  <li class="li1"><span class="s3"></span><span class="s1">{%- for pub in _pubs.reports -%} {%- include pub_entry.html pub=pub -%} {%- endfor -%}</span></li>
+</ol>
+<p class="p1"><span class="s1">{%- endif -%}</span></p>
+</body>
+</html>
