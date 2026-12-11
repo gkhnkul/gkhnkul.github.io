@@ -8,110 +8,61 @@
 #   details:  vol/issue/pages/location etc.
 #   year:     publication year (string, for sorting)
 
-journal:
-  - authors: [Chidera Biringa, "Gokhan Kul*"]
-    title: "Detecting Hard-Coded Credentials in Software Repositories via LLMs"
-    venue: "ACM Digital Threats: Research and Practice"
-    details: "2025, DOI: 10.1145/3744756"
-    year: "2025"
-
-  - authors: [Priscila Silva, Gaspard Baye, Mindy Hotchkiss, "Gokhan Kul*", Nathaniel D. Bastian, Lance Fiondella]
-    title: "Regression and Time Series Mixture Approaches to Predict System Performance and Assess Resilience"
-    venue: "IEEE Transactions on Reliability"
-    details: "2024, DOI: 10.1109/TR.2024.3471409"
-    year: "2024"
-
-  - authors: [Pahalavan Rajkumar Dheivanayahi, Ryan Berry, Nicholas Costagliola, Lance Fiondella, Nathaniel D. Bastian, "Gokhan Kul*"]
-    title: "Explainability of Network Intrusion Detection using Transformers: A Packet-Level Approach"
-    venue: "IEEE Access"
-    details: "2025, DOI: 10.1109/ACCESS.2024.3525008"
-    year: "2025"
-
-  - authors: [Zakaria Faddi, Karen da Mata, Priscila Silva, Vidhyashree Nagaraju, Susmita Ghosh, "Gokhan Kul*", Lance Fiondella]
-    title: "Quantitative Assessment of Machine Learning Reliability and Resilience"
-    venue: "Risk Analysis (Wiley)"
-    details: "2024, DOI: 10.1111/risa.14666"
-    year: "2024"
-
-  - authors: [Chidera Biringa, "Gokhan Kul*"]
-    title: "PACE: A Program Analysis Framework for Continuous Performance Prediction"
-    venue: "ACM Transactions on Software Engineering and Methodology (TOSEM)"
-    details: "33(4), 2024, DOI: 10.1145/3637230"
-    year: "2024"
-
-  - authors: ["Gokhan Kul*", Shambhu Upadhyaya, Andrew Hughes]
-    title: "An Analysis of Complexity of Insider Attacks to Databases"
-    venue: "ACM Transactions on Management Information Systems (TMIS)"
-    details: "2021, DOI: 10.1145/3391231"
-    year: "2021"
-
-  - authors: [Akash Sundararaj, "Gokhan Kul*"]
-    title: "Impact Analysis of Training Data Characteristics for Phishing Email Classification"
-    venue: "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications (JoWUA)"
-    details: "2021, DOI: 10.22667/JOWUA.2021.06.30.085"
-    year: "2021"
-
-  - authors: [Heather Craddock, Lakshmi Prasanna Konudula, "Gokhan Kul*"]
-    title: "A Survey on the Challenges of Implementing Physical Memory Pools"
-    venue: "Journal of Internet Services and Information Security (JISIS)"
-    details: "2019"
-    year: "2019"
-
-  - authors: ["Gokhan Kul*", Duc Luong, Ting Xie, Varun Chandola, Oliver Kennedy, Shambhu Upadhyaya]
-    title: "Similarity Metrics for SQL Query Clustering"
-    venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
-    details: "2018, DOI: 10.1109/TKDE.2018.2831214"
-    year: "2018"
-
-  - authors: ["Gokhan Kul*", Shambhu Upadhyaya]
-    title: "Towards Cyber Ontology for Insider Threats in the Financial Sector"
-    venue: "JoWUA"
-    details: "6(4): 64–85, 2015, DOI: 10.22667/JOWUA.2015.12.31.064"
-    year: "2015"
-
-  - authors: ["Gokhan Kul*", Tansel Ozyer, Bulent Tavli]
-    title: "IEEE 802.11 WLAN based Real Time Indoor Positioning: Literature Survey and Experimental Investigations"
-    venue: "Procedia Computer Science"
-    details: "34:157–164, 2014, DOI: 10.1016/j.procs.2014.07.078"
-    year: "2014"
-
-bookchapter:
-  - authors: [Lars Schmitt, "Gokhan Kul*"]
-    title: "Anti-Forensic Measures and Their Impact on Forensic Investigations"
-    venue: "Adversarial Multimedia Forensics (Springer)"
-    details: "2023, DOI: 10.1007/978-3-031-49803-9_10"
-    year: "2023"
-
-  - authors: ["Gokhan Kul*", Chidera Biringa]
-    title: "Forensics in Cyber-Physical Systems"
-    venue: "A Practical Guide to Security and Privacy in Cyber-Physical Systems (World Scientific)"
-    details: "2023, DOI: 10.1142/9789811273551_0003"
-    year: "2023"
-
 conference:
 
   - authors: [Chidera Biringa, Ajmal Abbas, Vishnu Selvaraj, "Gokhan Kul*"]
     title: "VulStyle: A Multi-Modal Pre-Training for Code Stylometry-Augmented Vulnerability Detection"
     venue: "IEEE/IFIP DSN"
-    details: "2026"
+    details: "DOI: 10.1109/DSN69566.2026.00043"
+    year: "2026"
+
+  - authors: [Adam Trott and Cameron Popillo, Nathaniel D. Bastian, Ruolin Zhou, "Gokhan Kul*"]
+    title: "DQNGuard: Towards Open-World RF Preliminary-Action Detection"
+    venue: "IEEE MILCOM"
+    details: "Track 3 - Cybersecurity and Trusted Edge Computing, DOI: 10.1109/MILCOM67113.2026.11820244"
+    year: "2026"
+
+  - authors: [Misha Kurtz, "Gokhan Kul*"]
+    title: "Autonomous Multimodal Hybrid RAG for Robust Malware Reverse Engineering"
+    venue: "IEEE MILCOM"
+    details: "WS 3 - Security, Resilient, and Robustness of Systems and Software, DOI: 10.1109/MILCOM67113.2026.11819947"
+    year: "2026"
+
+  - authors: ["Gokhan Kul*", Goktug Ekinci]
+    title: "Consensus-Free, Tamper-Evident Command Authorization for Contested UAV and Satellite Operations"
+    venue: "IEEE MILCOM"
+    details: "WS11 - Assurance and Resilience for UAS and Counter-UAS Systems, DOI: 10.1109/MILCOM67113.2026.11820164"
+    year: "2026"
+
+  - authors: [Mayank Raj, Nathaniel D. Bastian, Lance Fiondella, "Gokhan Kul*"]
+    title: "MITRE ATT&CK-based attack chain prediction using hybrid LSTM-Markov models for cyber risk assessment"
+    venue: "SECRYPT"
+    details: "2026, DOI: 10.5220/0015075400004103"
+    year: "2026"
+
+
+  - authors: [Mary Nankya, Fatemeh Salboukh, "Gokhan Kul*", Lance Fiondella]
+    title: "Guardrails Under Fire: Automated Red-Teaming and Prompt-Cleaning Defense for Open-Source LLMs"
+    venue: "IEEE Cyber Awareness and Research Symposium (IEEE CARS)"
+    details: "to appear"
     year: "2026"
 
   - authors: [Mayank Raj, Nathaniel D. Bastian, Lance Fiondella, "Gokhan Kul*"]
     title: "From Threat Intelligence to Decision Theory: ATT&CK-Derived Utility Functions for Adversarial Risk Analysis in NIDS"
     venue: "IEEE/IFIP DSN2026 56th Annual IEEE International Conference on Dependable Systems and Networks Workshops (DSN-W)"
-    details: "2026"
+    details: "2026, to appear"
     year: "2026"
 
   - authors: [Jaswanth Chithu Sudharsan, "Gokhan Kul*"]
     title: "ThermalQuest: Gamifying Thermal Side-Channel Attack Education with Interactive Pipeline and Memory Visualization"
     venue: "IEEE/IFIP DSN2026 56th Annual IEEE International Conference on Dependable Systems and Networks Workshops (DSN-W)"
-    details: "2026"
+    details: "2026, to appear"
     year: "2026"
 
   - authors: [Shreyash Tiwari, Nathaniel D. Bastian, "Gokhan Kul*"]
     title: "DQN-IDS: A Deep Reinforcement Learning Approach for Open Set-Enabled Intrusion Detection"
     venue: "NDSS SDIoTSec Workshop"
-    details: "2026, to appear"
+    details: "DOI: 10.14722/sdiotsec.2026.23097"
     year: "2026"
 
   - authors: [Adam Trott, Henry Thompson, "Gokhan Kul*"]
@@ -123,25 +74,25 @@ conference:
   - authors: [Alexandre Broggi, Nathaniel D. Bastian, Lance Fiondella, "Gokhan Kul*"]
     title: "Scaling Through Pruning for Resource-Aware Embedded Intrusion Detection on the Edge"
     venue: "IEEE MILCOM"
-    details: "2025, to appear"
+    details: "DOI: 10.1109/MILCOM64451.2025.11310621"
     year: "2025"
 
   - authors: [Nicholas Costagliola, Goktug Ekinci, Nathaniel D. Bastian, Lance Fiondella, "Gokhan Kul*"]
     title: "Replay or Regret: Evaluating Continual Learning Methods for Robust Intrusion Detection"
     venue: "IEEE MILCOM"
-    details: "2025, to appear"
+    details: "2025, DOI: 10.1109/MILCOM64451.2025.11310341"
     year: "2025"
 
   - authors: [Priscila Silva, Gaspard Baye, Nicholas Costagliola, Nathaniel D. Bastian, "Gokhan Kul*", Lance Fiondella]
     title: "A Repair-Time Trigger for Cyberattack Classifiers"
     venue: "IEEE MILCOM"
-    details: "2025, to appear"
+    details: "DOI: 10.1109/MILCOM64451.2025.11310778"
     year: "2025"
 
   - authors: [Pooja Chigurupati, Ashok Kumar Patel, "Gokhan Kul*"]
     title: "Transfer Learning in Adversarial Attacks Across Graph Neural Networks"
     venue: "IEEE MILCOM"
-    details: "2025, to appear"
+    details: "DOI: 10.1109/MILCOM64451.2025.11310019"
     year: "2025"
 
   - authors: [Alexandre Broggi, Gaspard Baye, Priscila Silva, Nicholas Costagliola, Nathaniel Bastian, Lance Fiondella, "Gokhan Kul*"]
@@ -269,3 +220,83 @@ conference:
     venue: "UYMS"
     details: "2014"
     year: "2014"
+
+journal:
+  - authors: [Chidera Biringa, "Gokhan Kul*"]
+    title: "Detecting Hard-Coded Credentials in Software Repositories via LLMs"
+    venue: "ACM Digital Threats: Research and Practice"
+    details: "2025, DOI: 10.1145/3744756"
+    year: "2025"
+
+  - authors: [Priscila Silva, Gaspard Baye, Mindy Hotchkiss, "Gokhan Kul*", Nathaniel D. Bastian, Lance Fiondella]
+    title: "Regression and Time Series Mixture Approaches to Predict System Performance and Assess Resilience"
+    venue: "IEEE Transactions on Reliability"
+    details: "2024, DOI: 10.1109/TR.2024.3471409"
+    year: "2024"
+
+  - authors: [Pahalavan Rajkumar Dheivanayahi, Ryan Berry, Nicholas Costagliola, Lance Fiondella, Nathaniel D. Bastian, "Gokhan Kul*"]
+    title: "Explainability of Network Intrusion Detection using Transformers: A Packet-Level Approach"
+    venue: "IEEE Access"
+    details: "2025, DOI: 10.1109/ACCESS.2024.3525008"
+    year: "2025"
+
+  - authors: [Zakaria Faddi, Karen da Mata, Priscila Silva, Vidhyashree Nagaraju, Susmita Ghosh, "Gokhan Kul*", Lance Fiondella]
+    title: "Quantitative Assessment of Machine Learning Reliability and Resilience"
+    venue: "Risk Analysis (Wiley)"
+    details: "2024, DOI: 10.1111/risa.14666"
+    year: "2024"
+
+  - authors: [Chidera Biringa, "Gokhan Kul*"]
+    title: "PACE: A Program Analysis Framework for Continuous Performance Prediction"
+    venue: "ACM Transactions on Software Engineering and Methodology (TOSEM)"
+    details: "33(4), 2024, DOI: 10.1145/3637230"
+    year: "2024"
+
+  - authors: ["Gokhan Kul*", Shambhu Upadhyaya, Andrew Hughes]
+    title: "An Analysis of Complexity of Insider Attacks to Databases"
+    venue: "ACM Transactions on Management Information Systems (TMIS)"
+    details: "2021, DOI: 10.1145/3391231"
+    year: "2021"
+
+  - authors: [Akash Sundararaj, "Gokhan Kul*"]
+    title: "Impact Analysis of Training Data Characteristics for Phishing Email Classification"
+    venue: "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications (JoWUA)"
+    details: "2021, DOI: 10.22667/JOWUA.2021.06.30.085"
+    year: "2021"
+
+  - authors: [Heather Craddock, Lakshmi Prasanna Konudula, "Gokhan Kul*"]
+    title: "A Survey on the Challenges of Implementing Physical Memory Pools"
+    venue: "Journal of Internet Services and Information Security (JISIS)"
+    details: "2019"
+    year: "2019"
+
+  - authors: ["Gokhan Kul*", Duc Luong, Ting Xie, Varun Chandola, Oliver Kennedy, Shambhu Upadhyaya]
+    title: "Similarity Metrics for SQL Query Clustering"
+    venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
+    details: "2018, DOI: 10.1109/TKDE.2018.2831214"
+    year: "2018"
+
+  - authors: ["Gokhan Kul*", Shambhu Upadhyaya]
+    title: "Towards Cyber Ontology for Insider Threats in the Financial Sector"
+    venue: "JoWUA"
+    details: "6(4): 64–85, 2015, DOI: 10.22667/JOWUA.2015.12.31.064"
+    year: "2015"
+
+  - authors: ["Gokhan Kul*", Tansel Ozyer, Bulent Tavli]
+    title: "IEEE 802.11 WLAN based Real Time Indoor Positioning: Literature Survey and Experimental Investigations"
+    venue: "Procedia Computer Science"
+    details: "34:157–164, 2014, DOI: 10.1016/j.procs.2014.07.078"
+    year: "2014"
+
+bookchapter:
+  - authors: [Lars Schmitt, "Gokhan Kul*"]
+    title: "Anti-Forensic Measures and Their Impact on Forensic Investigations"
+    venue: "Adversarial Multimedia Forensics (Springer)"
+    details: "2023, DOI: 10.1007/978-3-031-49803-9_10"
+    year: "2023"
+
+  - authors: ["Gokhan Kul*", Chidera Biringa]
+    title: "Forensics in Cyber-Physical Systems"
+    venue: "A Practical Guide to Security and Privacy in Cyber-Physical Systems (World Scientific)"
+    details: "2023, DOI: 10.1142/9789811273551_0003"
+    year: "2023"
